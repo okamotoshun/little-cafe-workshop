@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Café Workshop</title>
+  <meta name="title-ja" content="バランス調整のしくみ｜Little Café Workshop">
+  <meta name="title-en" content="How we balance it | Little Café Workshop">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="balance.css">
+  <script src="../assets/lang.js"></script>
+  <script src="balance.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">Little Café Workshop</a>
+    <nav>
+      <a href="../play/"><span lang="ja">遊ぶ</span><span lang="en">Play</span></a>
+      <a href="./" aria-current="page"><span lang="ja">バランス</span><span lang="en">Balance</span></a>
+      <a href="../presskit/"><span lang="ja">プレスキット</span><span lang="en">Press kit</span></a>
+      <a href="../privacy/"><span lang="ja">プライバシー</span><span lang="en">Privacy</span></a>
+    </nav>
+    <button class="lang-toggle" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap viz-root">
+  <h1 style="margin-top:40px"><span lang="ja">AI に何百回も営業させて、バランスを確かめる</span><span lang="en">Hundreds of bot-run cafés, one balanced game</span></h1>
+  <p class="lead" lang="ja">性格の違う6人の自動プレイヤーが、3つの場所でそれぞれ何十回もお店を営業します。ゲームの数字を変えるたびにこれを回し、倒産しすぎないか・場所や作戦の差が大きすぎないかを確かめています。</p>
+  <p class="lead" lang="en">Six automated players with different play styles each run the café dozens of times in three locations. We rerun this every time a game number changes, to check that bankruptcies stay rare and no location or strategy is far too strong.</p>
+  <p class="muted" id="meta"></p>
+
+  <div class="kpis" id="kpis"></div>
+
+  <h2><span lang="ja">合格ラインのチェック</span><span lang="en">Balance targets</span></h2>
+  <p class="muted" lang="ja">開発の途中なので、まだ届いていない項目もあります。届いていない項目が、次に直すところです。</p>
+  <p class="muted" lang="en">The game is still in development, so some targets are not met yet. Those are what we tune next.</p>
+  <ul class="checks" id="checks"></ul>
+
+  <div class="filters" role="group" aria-label="場所 / Location" id="filters"></div>
+
+  <section class="card chart-card">
+    <h3><span lang="ja">手元の現金の推移（中央値）</span><span lang="en">Cash on hand over time (median)</span></h3>
+    <p class="muted" lang="ja">毎晩の現金。同じ作戦で乱数だけ変えた回の真ん中の値です。0 より下は資金切れ（救済の借入をした日）。</p>
+    <p class="muted" lang="en">Cash each night: the middle value across runs that differ only in their random seed. Below zero means the café ran out of money.</p>
+    <div class="legend" id="legend-cash"></div>
+    <div class="chart" id="chart-cash"></div>
+  </section>
+
+  <section class="card chart-card">
+    <h3><span lang="ja">1日あたりの営業利益（1回ずつ）</span><span lang="en">Operating profit per day (each run)</span></h3>
+    <p class="muted" lang="ja">点1つが1回の営業。縦の線はその作戦の中央値です。点が横に広がるほど「運」で結果が変わります。</p>
+    <p class="muted" lang="en">Each dot is one run; the vertical tick is the strategy's median. The wider the spread, the more luck matters.</p>
+    <div class="chart" id="chart-profit"></div>
+  </section>
+
+  <section class="card chart-card">
+    <h3><span lang="ja">数字の一覧</span><span lang="en">All numbers</span></h3>
+    <div class="table-scroll"><table id="table"></table></div>
+  </section>
+
+  <h2><span lang="ja">自動プレイヤーの6つの作戦</span><span lang="en">The six bot strategies</span></h2>
+  <div class="grid" id="strategies"></div>
+
+  <p class="muted" style="margin-top:32px" lang="ja">データは <code>dart run tool/balance/run.dart</code> の出力（build/balance/summary.json）をそのまま使っています。ゲームの画面を使わず、1日の計算だけを高速に回しています。</p>
+  <p class="muted" style="margin-top:32px" lang="en">The data is the raw output of <code>dart run tool/balance/run.dart</code> (build/balance/summary.json). It runs the day simulation directly, without the game's screens.</p>
+</main>
+
+<div class="tooltip" id="tooltip" role="status" hidden></div>
+
+<footer class="site">
+  <div class="wrap">
+    © 2026 Little Café Workshop ·
+    <a href="../privacy/"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy policy</span></a>
+  </div>
+</footer>
+</body>
+</html>

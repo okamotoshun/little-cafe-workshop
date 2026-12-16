@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Café Workshop</title>
+  <meta name="title-ja" content="Little Café Workshop｜北欧の町で小さなカフェをひらく">
+  <meta name="title-en" content="Little Café Workshop | Open a little café in a Nordic town">
+  <meta name="description" content="北欧風の町で、1日1ターンで小さなカフェを育てる経営シミュレーション（iOS / Android、開発中）。">
+  <meta property="og:title" content="Little Café Workshop">
+  <meta property="og:description" content="北欧風の町で、1日1ターンで小さなカフェを育てる経営シミュレーション（開発中）">
+  <meta property="og:image" content="assets/screens/business_ja.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/lang.js"></script>
+  <style>
+    .hero { padding: 48px 0 24px; display: grid; gap: 32px; grid-template-columns: 1fr; }
+    @media (min-width: 880px) { .hero { grid-template-columns: 1fr 1.25fr; align-items: center; } }
+    .hero .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    .feature h3 { margin-top: 0; }
+    .steps { counter-reset: s; list-style: none; padding: 0; display: grid; gap: 12px; }
+    .steps li { counter-increment: s; padding-left: 44px; position: relative; }
+    .steps li::before {
+      content: counter(s); position: absolute; left: 0; top: 2px; width: 30px; height: 30px;
+      border-radius: 50%; background: var(--moss); color: #fff; display: grid; place-items: center;
+      font-weight: 700; font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Little Café Workshop</a>
+    <nav>
+      <a href="play/"><span lang="ja">遊ぶ</span><span lang="en">Play</span></a>
+      <a href="balance/"><span lang="ja">バランス</span><span lang="en">Balance</span></a>
+      <a href="presskit/"><span lang="ja">プレスキット</span><span lang="en">Press kit</span></a>
+      <a href="privacy/"><span lang="ja">プライバシー</span><span lang="en">Privacy</span></a>
+    </nav>
+    <button class="lang-toggle" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="badge"><span lang="ja">開発中・2027年 公開予定</span><span lang="en">In development · coming 2027</span></span>
+      <h1 lang="ja">北欧の小さな町で、<br>あなたのカフェをひらこう。</h1>
+      <h1 lang="en">Open your own little café<br>in a Nordic town.</h1>
+      <p class="lead" lang="ja">1日1ターンで、メニュー・値段・仕入れ・スタッフを決めて開店。夜にその日の結果を見て、明日の作戦を立てる。ゆっくり考えられる、カフェ経営シミュレーションです。</p>
+      <p class="lead" lang="en">Each day is one turn: set the menu, prices, stock and staff, then open the doors. In the evening you read the day's results and plan tomorrow. A calm café management sim you can play at your own pace.</p>
+      <div class="cta">
+        <a class="btn" href="play/"><span lang="ja">ブラウザで遊んでみる</span><span lang="en">Play in your browser</span></a>
+        <a class="btn secondary" href="balance/"><span lang="ja">バランス調整のしくみ</span><span lang="en">How we balance it</span></a>
+      </div>
+      <p class="muted" lang="ja">iPhone・Android 向けに開発中（日本語・英語）。ブラウザ版は開発中の体験版で、まだ仮の画面もあります。</p>
+      <p class="muted" lang="en">Coming to iPhone and Android (Japanese and English). The browser version is an early work-in-progress build; some screens are still placeholders.</p>
+    </div>
+    <figure>
+      <a href="play/"><img class="shot" lang="ja" src="assets/screens/business_ja.png" alt="営業中の店内" width="1688" height="780"><img class="shot" lang="en" src="assets/screens/business_en.png" alt="The café open for business" width="1688" height="780"></a>
+      <figcaption><span lang="ja">ブラウザ版の営業中の画面（開発中）。画像を押すと遊べます</span><span lang="en">The browser build while the café is open (work in progress). Tap to play</span></figcaption>
+    </figure>
+  </section>
+
+  <h2><span lang="ja">どんなゲーム？</span><span lang="en">What is it?</span></h2>
+  <div class="grid">
+    <div class="card feature">
+      <h3><span lang="ja">1日1ターン</span><span lang="en">One day, one turn</span></h3>
+      <p lang="ja">朝に準備して開店、夜に結果を見る。くり返すほど「明日はこうしよう」が増えていきます。</p>
+      <p lang="en">Prepare in the morning, open, and review at night. Every day gives you a new idea for tomorrow.</p>
+    </div>
+    <div class="card feature">
+      <h3><span lang="ja">お店選びから</span><span lang="en">Choose your shop</span></h3>
+      <p lang="ja">間借り・居抜き・スケルトン・購入／建築、そして途中での移転。場所と物件で、来るお客さんも家賃も変わります。</p>
+      <p lang="en">Share a space, take over a fitted shop, start from a bare shell, buy or build, and relocate later. Location changes both your rent and your regulars.</p>
+    </div>
+    <div class="card feature">
+      <h3><span lang="ja">内装にこだわる</span><span lang="en">Make it yours</span></h3>
+      <p lang="ja">木・無機質・打ちっぱなし・モダン。壁・床・カウンターを選ぶと、お店の雰囲気と客層が変わります。</p>
+      <p lang="en">Wood, minimal, concrete or modern. Your walls, floor and counter set the mood and attract different customers.</p>
+    </div>
+    <div class="card feature">
+      <h3><span lang="ja">本物に近い数字</span><span lang="en">Real-world numbers</span></h3>
+      <p lang="ja">原価率・人件費・FL比率・開業の借入。遊んでいるうちに、カフェ経営の勘所が分かってきます。</p>
+      <p lang="en">Food cost, labor, FL ratio and startup loans. You pick up how real cafés work just by playing.</p>
+    </div>
+  </div>
+
+  <h2><span lang="ja">目指している見た目</span><span lang="en">Where the look is heading</span></h2>
+  <figure>
+    <img class="shot" src="assets/mock/p6_koji.png" alt="" width="1704" height="786" loading="lazy">
+    <figcaption><span lang="ja">デザインのモック（工事中の店内）。実際の画面とは異なります</span><span lang="en">Design mock-up (café under renovation), not final in-game footage</span></figcaption>
+  </figure>
+
+  <h2><span lang="ja">つくり方</span><span lang="en">How it's made</span></h2>
+  <ol class="steps">
+    <li lang="ja"><b>人は判断、AI が実装。</b>企画・仕様・デザインの決定は作者が行い、コード・テスト・資料づくりは AI（Claude）が担当しています。決めたことはすべて記録しています。</li>
+    <li lang="en"><b>A human decides, an AI builds.</b> The author makes every design and product decision; the AI (Claude) writes the code, tests and docs. Every decision is logged.</li>
+    <li lang="ja"><b>自動プレイヤーでバランス調整。</b>性格の違う自動プレイヤーに何百回も営業させ、倒産率や場所の差を数字で確かめています。<a href="balance/">結果のグラフ</a></li>
+    <li lang="en"><b>Balanced by bots.</b> Automated players with different play styles run the café hundreds of times so we can check bankruptcy rates and location differences with real numbers. <a href="balance/">See the charts</a></li>
+    <li lang="ja"><b>オフラインで遊べる買い切り。</b>広告や個人情報の収集はありません。第1章まで無料、続きは一度の購入で解放する予定です。</li>
+    <li lang="en"><b>Offline, buy once.</b> No ads and no personal data collection. Chapter 1 is planned to be free, with the rest unlocked by a single purchase.</li>
+  </ol>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    © 2026 Little Café Workshop ·
+    <a href="privacy/"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy policy</span></a> ·
+    <a href="presskit/"><span lang="ja">プレスキット</span><span lang="en">Press kit</span></a>
+  </div>
+</footer>
+</body>
+</html>
